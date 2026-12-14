@@ -1,0 +1,26 @@
+/* ============================================================================
+   assets/css/estilos.css
+   Estilos complementarios sobre Bootstrap 5.3.3 para TecnoStock
+   ============================================================================ */
+
+.codigo-producto {
+    font-family: var(--bs-font-monospace);
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.fila-stock-bajo {
+    border-left: 4px solid var(--bs-danger);
+}
+
+.fila-inactiva {
+    opacity: 0.72;
+}
+
+.tarjeta-kpi {
+    transition: transform 0.15s ease-in-out;
+}
+
+.tarjeta-kpi:hover {
+    transform: translateY(-2px);
+}
